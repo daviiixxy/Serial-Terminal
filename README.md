@@ -1,8 +1,8 @@
 # Terminal Serial — Aplicação Desktop em C (Win32 API)
 
 > **Disciplina:** Microcontroladores e Processadores — UEA  
-> **Autor:** Davi  
-> **Linguagem:** C (Puro, sem dependências externas)  
+> **Autor:** Paulo Davi  
+> **Linguagem:** C   
 > **Plataforma:** Windows (API nativa Win32)
 
 ---
