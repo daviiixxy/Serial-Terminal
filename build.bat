@@ -22,8 +22,8 @@ echo ============================================
 echo.
 
 echo [1/2] Compilando...
-gcc -O2 -Wall -Wextra ^
-    main.c serial.c logger.c simulator.c ^
+gcc -O2 -Wall -Wextra -IInc ^
+    Src\main.c Src\serial.c Src\logger.c Src\simulator.c ^
     -o terminal_serial.exe ^
     -mwindows -lcomctl32 -lm
 

@@ -30,10 +30,15 @@ O programa foi desenvolvido inteiramente em **C puro** utilizando apenas a **API
 
 ```
 App/
-├── main.c              # Interface GUI Win32 (janela, botões, terminal, thread Rx)
-├── serial.h / serial.c # Módulo de comunicação serial (Win32 COM Port API)
-├── logger.h / logger.c # Módulo de data logging (gravação em arquivo com timestamps)
-├── simulator.h / .c    # Simulador de telemetria de sensores
+├── Src/
+│   ├── main.c              # Interface GUI Win32 (janela, botões, terminal, thread Rx)
+│   ├── serial.c            # Módulo de comunicação serial (Win32 COM Port API)
+│   ├── logger.c            # Módulo de data logging (gravação em arquivo com timestamps)
+│   └── simulator.c         # Simulador de telemetria de sensores
+├── Inc/
+│   ├── serial.h            # Cabeçalhos da serial
+│   ├── logger.h            # Cabeçalhos do logger
+│   └── simulator.h         # Cabeçalhos do simulador
 ├── led_serial.ino      # Sketch Arduino Mega para teste (liga/desliga LED via serial)
 ├── build.bat           # Script de compilação (GCC/MinGW)
 ├── terminal_serial.exe # Executável compilado
@@ -54,7 +59,7 @@ App/
 Basta executar o script `build.bat` ou rodar diretamente no terminal:
 
 ```bash
-gcc -O2 -Wall main.c serial.c logger.c simulator.c -o terminal_serial.exe -mwindows -lcomctl32 -lm
+gcc -O2 -Wall -Wextra -IInc Src\main.c Src\serial.c Src\logger.c Src\simulator.c -o terminal_serial.exe -mwindows -lcomctl32 -lm
 ```
 
 ---
