@@ -1,0 +1,13 @@
+# Executavel compilado
+*.exe
+
+# Pasta de logs gerados em tempo de execucao
+logs/
+
+# Arquivos objeto
+*.o
+*.obj
+
+# Arquivos temporarios do Windows
+Thumbs.db
+Desktop.ini
